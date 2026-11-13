@@ -30,6 +30,7 @@ title: Mastiff Technical Reference
         <br>
         <strong>ESXI 7 Free Key: 1J29L-DC201-589G9-0L8RP-0RF4n</strong> 
       </div>
+      <a href="https://mastiff-systems-installers.nyc3.cdn.digitaloceanspaces.com/VMware/VMware_ESXi_6.7.1.iso" target="_blank" class="read-more">Download 6.7</a><br>
       <a href="https://mastiff-systems-installers.nyc3.cdn.digitaloceanspaces.com/VMware/VMware-VMvisor-Installer-7.0U3n-21930508.x86_64.iso" target="_blank" class="read-more">Download 7.0U3n</a><br>
       <a href="https://mastiff-systems-installers.nyc3.cdn.digitaloceanspaces.com/VMware/VMware-VMvisor-Installer-8.0.0.update02-22380479.x86_64-Dell_Customized-A03-1.iso" target="_blank" class="read-more">Download 8.0</a><br>
       <a href="
