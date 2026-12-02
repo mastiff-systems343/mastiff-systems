@@ -2,7 +2,9 @@
 layout: page
 title: Privacy Policy
 ---
-## Privacy Policy
+## PRIVACY POLICY
+
+**MASTIFF SYSTEMS**
 
 **Effective Date:** September 18, 2025
 
