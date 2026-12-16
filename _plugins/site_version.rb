@@ -23,9 +23,8 @@ module MastiffSystems
           site.config["version"] = "v" + Time.now.strftime("%Y.%m.%d")
           site.data["commits"] = []
         else
-          dirty = git("status", "--porcelain").empty? ? "" : "-dev"
           base  = site.config.fetch("version_base", "1.0")
-          site.config["version"]     = "v#{base}.#{count}#{dirty}"
+          site.config["version"]     = "v#{base}.#{count}"
           site.config["version_sha"] = git("rev-parse", "--short", "HEAD")
           site.data["commits"]       = commit_history
         end
