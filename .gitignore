@@ -37,3 +37,7 @@
 
 .jekyll-cache/
 _site/
+
+_data/last_commit.yml
+
+(echo.&echo _data/last_commit.yml)>>.gitignore

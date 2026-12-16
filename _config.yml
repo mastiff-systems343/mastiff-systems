@@ -34,8 +34,6 @@ logo:
 
 locale: "en-US" 
 
-version: v1.2.1
-
 future: true
 timezone: America/Chicago 
 

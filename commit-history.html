@@ -1,0 +1,49 @@
+---
+layout: default
+title: Commit History
+permalink: /commit-history/
+---
+
+<section class="commit-history-page mw7 center pa4">
+  <h1 class="f2 mb2">Commit History</h1>
+  <p class="mt0 mb4 o-70">
+    Current build: <strong>{{ site.version }}</strong>
+    · {{ site.data.commits | size }} commits
+  </p>
+
+  {% if site.data.commits.size > 0 %}
+  <ol class="commit-list list pl0">
+    {% for c in site.data.commits %}
+    <li class="commit-item">
+      <div class="commit-msg">{{ c.message | escape }}</div>
+      <div class="commit-meta">
+        <span class="commit-sha">{{ c.sha }}</span>
+        <span>{{ c.date | date: "%b %-d, %Y" }}</span>
+        <span>{{ c.author | escape }}</span>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+  {% else %}
+  <p>Commit history isn't available for this build.</p>
+  {% endif %}
+</section>
+
+<style>
+  .commit-item {
+    padding: 0.85rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .commit-msg { font-weight: 600; }
+  .commit-meta {
+    margin-top: 0.25rem;
+    font-size: 0.8rem;
+    opacity: 0.65;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .commit-sha {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+</style>
