@@ -748,10 +748,22 @@ section#team .section-subheading {
 }
 }
 
+/* Partners */
+#partners .team-member img {
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  width: 220px;
+  height: 90px;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  margin: 0 auto 1.5rem;
+}
+
 /* Contact */
 section#contact {
   background-color: #423941;
-  background-image: url("../img/map-image.png");
   background-repeat: no-repeat;
   background-position: center;
 }
